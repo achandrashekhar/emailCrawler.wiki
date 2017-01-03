@@ -7,4 +7,6 @@ To crawl my email INBOX folder, I used the JavaMail API.
 To render the HTML pages from my servlets, I used Apache Velocity, a java based framework.
 I used Java Servlets for the REST API. 
 
-(In order for this project to work, if you are receiving receipts on your Gmail, you need to turn off less secure apps access.)  
+EmailCrawlers such as this can have a wide variety of applications, you could find out how much you spend on Amazon, how much you are spending on GoogleExpress, basically, for anything that would generate a receipt sent on your email!
+
+(In order for this project to work, if you are receiving receipts on your Gmail, you need to turn off less secure apps access in your Google security settings.)  
